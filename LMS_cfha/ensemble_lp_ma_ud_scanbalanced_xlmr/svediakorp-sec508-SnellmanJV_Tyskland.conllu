@@ -1,21 +1,3 @@
-# sent_id = 64
-# text = Största delen af staden är regelbunden, med raka och hvarandra rätvinkligt afskärande gator.
-1	Största	stor	ADJ	_	Case=Nom|Definite=Def|Degree=Sup	2	amod	_	_
-2	delen	del	NOUN	_	Case=Nom|Definite=Def|Gender=Com|Number=Sing	6	nsubj	_	_
-3	af	af	ADP	_	_	4	case	_	_
-4	staden	stad	NOUN	_	Case=Nom|Definite=Def|Gender=Com|Number=Sing	2	nmod	_	_
-5	är	vara	AUX	_	Mood=Ind|Tense=Pres|VerbForm=Fin|Voice=Act	6	cop	_	_
-6	regelbunden	regelbunden	ADJ	_	Case=Nom|Definite=Ind|Degree=Pos|Gender=Com|Number=Sing|Tense=Past|VerbForm=Part	0	root	_	_
-7	,	,	PUNCT	_	_	6	punct	_	_
-8	med	med	ADP	_	_	14	case	_	_
-9	raka	rak	ADJ	_	Case=Nom|Definite=Ind|Degree=Pos|Number=Plur	14	amod	_	_
-10	och	och	CCONJ	_	_	13	cc	_	_
-11	hvarandra	hvarandra	PRON	_	Case=Acc|Definite=Def|Number=Plur|PronType=Rcp	13	obl	_	_
-12	rätvinkligt	rätvinklig	ADV	_	Degree=Pos	13	advmod	_	_
-13	afskärande	afskärande	ADJ	_	Case=Nom|Degree=Pos|Tense=Pres|VerbForm=Part	9	amod	_	_
-14	gator	gata	NOUN	_	Case=Nom|Definite=Ind|Gender=Com|Number=Plur	6	obl	_	_
-15	.	.	PUNCT	_	_	6	punct	_	_
-
 # sent_id = 65
 # text = Husen äro jemnhöga och, ehuru ej af någon utmärkt arkitektur, i allmänhet vackra.
 1	Husen	hus	NOUN	_	Case=Nom|Definite=Def|Gender=Neut|Number=Plur	3	nsubj	_	_

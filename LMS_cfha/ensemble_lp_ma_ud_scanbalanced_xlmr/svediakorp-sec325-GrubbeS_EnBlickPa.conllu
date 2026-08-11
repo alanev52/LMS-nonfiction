@@ -780,6 +780,119 @@
 81	läror	lära	NOUN	_	Case=Nom|Definite=Ind|Gender=Com|Number=Plur	75	nmod	_	_
 82	.	.	PUNCT	_	_	22	punct	_	_
 
+# sent_id = 85
+# text = Den allmänna charakteren af denna åsigt utgöres, såsom jag redan vid ett föregående tillfälle anmärkt, af hans stränga fordran af förståndsenlighet äfven i Dikten, af en vis måtta i inbildningskraftens verksamhet, samt af ett alltid iakttaget afseende på förnuftsvärdighet, sedlighet och anständighet.
+1	Den	den	DET	_	Definite=Def|Gender=Com|Number=Sing|PronType=Art	3	det	_	_
+2	allmänna	allmän	ADJ	_	Case=Nom|Definite=Def|Degree=Pos	3	amod	_	_
+3	charakteren	charakter	NOUN	_	Case=Nom|Definite=Def|Gender=Com|Number=Sing	7	nsubj:pass	_	_
+4	af	af	ADP	_	_	6	case	_	_
+5	denna	denna	DET	_	Definite=Def|Gender=Com|Number=Sing|PronType=Dem	6	det	_	_
+6	åsigt	åsigt	NOUN	_	Case=Nom|Definite=Ind|Gender=Com|Number=Sing	3	nmod	_	_
+7	utgöres	utgöra	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin|Voice=Pass	0	root	_	_
+8	,	,	PUNCT	_	_	16	punct	_	_
+9	såsom	såsom	SCONJ	_	_	16	mark	_	_
+10	jag	jag	PRON	_	Case=Nom|Definite=Def|Gender=Com|Number=Sing|PronType=Prs	16	nsubj	_	_
+11	redan	redan	ADV	_	_	15	advmod	_	_
+12	vid	vid	ADP	_	_	15	case	_	_
+13	ett	en	DET	_	Definite=Ind|Gender=Neut|Number=Sing|PronType=Art	15	det	_	_
+14	föregående	föregående	ADJ	_	Case=Nom|Degree=Pos|Tense=Pres|VerbForm=Part	15	amod	_	_
+15	tillfälle	tillfälle	NOUN	_	Case=Nom|Definite=Ind|Gender=Neut|Number=Sing	16	obl	_	_
+16	anmärkt	anmärka	VERB	_	VerbForm=Sup|Voice=Act	7	advcl	_	_
+17	,	,	PUNCT	_	_	16	punct	_	_
+18	af	af	ADP	_	_	21	case	_	_
+19	hans	han	PRON	_	Case=Gen|Definite=Def|Poss=Yes|PronType=Prs	21	nmod:poss	_	_
+20	stränga	sträng	ADJ	_	Case=Nom|Definite=Def|Degree=Pos	21	amod	_	_
+21	fordran	fordran	NOUN	_	Case=Nom|Definite=Ind|Gender=Com|Number=Sing	7	obl	_	_
+22	af	af	ADP	_	_	23	case	_	_
+23	förståndsenlighet	förståndsenlighet	NOUN	_	Case=Nom|Definite=Ind|Gender=Com|Number=Sing	21	nmod	_	_
+24	äfven	äfven	ADV	_	_	26	advmod	_	_
+25	i	i	ADP	_	_	26	case	_	_
+26	Dikten	dikt	NOUN	_	Case=Nom|Definite=Def|Gender=Com|Number=Sing	23	nmod	_	_
+27	,	,	PUNCT	_	_	31	punct	_	_
+28	af	af	ADP	_	_	31	case	_	_
+29	en	en	DET	_	Definite=Ind|Gender=Com|Number=Sing|PronType=Art	31	det	_	_
+30	vis	vis	ADJ	_	Case=Nom|Definite=Ind|Degree=Pos|Gender=Com|Number=Sing	31	amod	_	_
+31	måtta	måtta	NOUN	_	Case=Nom|Definite=Ind|Gender=Com|Number=Sing	21	conj	_	_
+32	i	i	ADP	_	_	34	case	_	_
+33	inbildningskraftens	inbildningskraft	NOUN	_	Case=Gen|Definite=Def|Gender=Com|Number=Sing	34	nmod:poss	_	_
+34	verksamhet	verksamhet	NOUN	_	Case=Nom|Definite=Ind|Gender=Com|Number=Sing	31	nmod	_	_
+35	,	,	PUNCT	_	_	41	punct	_	_
+36	samt	samt	CCONJ	_	_	41	cc	_	_
+37	af	af	ADP	_	_	41	case	_	_
+38	ett	en	DET	_	Definite=Ind|Gender=Neut|Number=Sing|PronType=Art	41	det	_	_
+39	alltid	alltid	ADV	_	_	40	advmod	_	_
+40	iakttaget	iakttagen	ADJ	_	Case=Nom|Definite=Ind|Degree=Pos|Gender=Neut|Number=Sing|Tense=Past|VerbForm=Part	41	amod	_	_
+41	afseende	afseende	NOUN	_	Case=Nom|Definite=Ind|Gender=Neut|Number=Sing	21	conj	_	_
+42	på	på	ADP	_	_	43	case	_	_
+43	förnuftsvärdighet	förnuftsvärdighet	NOUN	_	Case=Nom|Definite=Ind|Gender=Com|Number=Sing	41	nmod	_	_
+44	,	,	PUNCT	_	_	45	punct	_	_
+45	sedlighet	sedlighet	NOUN	_	Case=Nom|Definite=Ind|Gender=Com|Number=Sing	43	conj	_	_
+46	och	och	CCONJ	_	_	47	cc	_	_
+47	anständighet	anständighet	NOUN	_	Case=Nom|Definite=Ind|Gender=Com|Number=Sing	43	conj	_	_
+48	.	.	PUNCT	_	_	7	punct	_	_
+
+# sent_id = 86
+# text = Snillet är ”Förståndet, Känslan, Bildningskraften i gemensam flygt, lyftande eller styrande hvarandra.”
+1	Snillet	snill	NOUN	_	Case=Nom|Definite=Def|Gender=Neut|Number=Sing	4	nsubj	_	_
+2	är	vara	AUX	_	Mood=Ind|Tense=Pres|VerbForm=Fin|Voice=Act	4	cop	_	_
+3	”	”	PUNCT	_	_	4	punct	_	_
+4	Förståndet	förstånd	NOUN	_	Case=Nom|Definite=Def|Gender=Neut|Number=Sing	0	root	_	_
+5	,	,	PUNCT	_	_	6	punct	_	_
+6	Känslan	känsla	NOUN	_	Case=Nom|Definite=Def|Gender=Com|Number=Sing	4	conj	_	_
+7	,	,	PUNCT	_	_	8	punct	_	_
+8	Bildningskraften	bildningskraft	NOUN	_	Case=Nom|Definite=Def|Gender=Com|Number=Sing	4	conj	_	_
+9	i	i	ADP	_	_	11	case	_	_
+10	gemensam	gemensam	ADJ	_	Case=Nom|Definite=Ind|Degree=Pos|Gender=Com|Number=Sing	11	amod	_	_
+11	flygt	flygt	NOUN	_	Case=Nom|Definite=Ind|Gender=Com|Number=Sing	4	nmod	_	_
+12	,	,	PUNCT	_	_	13	punct	_	_
+13	lyftande	lyftande	ADJ	_	Case=Nom|Degree=Pos|Tense=Pres|VerbForm=Part	11	conj	_	_
+14	eller	eller	CCONJ	_	_	15	cc	_	_
+15	styrande	styrande	ADJ	_	Case=Nom|Degree=Pos|Tense=Pres|VerbForm=Part	13	conj	_	_
+16	hvarandra	hvarandra	PRON	_	Case=Acc|Definite=Def|Number=Plur|PronType=Rcp	13	obj	_	_
+17	.	.	PUNCT	_	_	4	punct	_	_
+18	”	”	PUNCT	_	_	4	punct	_	_
+
+# sent_id = 87
+# text = Utan tvifvel måste det ock medgifvas, att Snillet, i detta ords rätta bemärkelse, innebär en oupplöslig förening af instinktlik ingifvelse och klar besinning, af bildningsgåfvans skapande kraft och det lugnt granskande förnuftets verksamhet.
+1	Utan	utan	ADP	_	_	2	case	_	_
+2	tvifvel	tvifvel	NOUN	_	Case=Nom|Definite=Ind|Gender=Com|Number=Sing	6	obl	_	_
+3	måste	måste	AUX	_	Mood=Ind|Tense=Pres|VerbForm=Fin|Voice=Act	6	aux	_	_
+4	det	den	PRON	_	Definite=Def|Gender=Neut|Number=Sing|PronType=Prs	6	expl	_	_
+5	ock	ock	ADV	_	_	6	advmod	_	_
+6	medgifvas	medgifva	VERB	_	VerbForm=Inf|Voice=Pass	0	root	_	_
+7	,	,	PUNCT	_	_	6	punct	_	_
+8	att	att	SCONJ	_	_	17	mark	_	_
+9	Snillet	snill	NOUN	_	Case=Nom|Definite=Def|Gender=Com|Number=Sing	17	nsubj	_	_
+10	,	,	PUNCT	_	_	9	punct	_	_
+11	i	i	ADP	_	_	15	case	_	_
+12	detta	denna	DET	_	Definite=Def|Gender=Neut|Number=Sing|PronType=Dem	13	det	_	_
+13	ords	ord	NOUN	_	Case=Gen|Definite=Ind|Gender=Neut|Number=Sing	15	nmod:poss	_	_
+14	rätta	rätt	ADJ	_	Case=Nom|Definite=Def|Degree=Pos	15	amod	_	_
+15	bemärkelse	bemärkelse	NOUN	_	Case=Nom|Definite=Ind|Gender=Com|Number=Sing	17	nmod	_	_
+16	,	,	PUNCT	_	_	15	punct	_	_
+17	innebär	innebära	VERB	_	Mood=Ind|Tense=Pres|VerbForm=Fin|Voice=Act	6	csubj:pass	_	_
+18	en	en	DET	_	Definite=Ind|Gender=Com|Number=Sing|PronType=Art	20	det	_	_
+19	oupplöslig	oupplöslig	ADJ	_	Case=Nom|Definite=Ind|Degree=Pos|Gender=Com|Number=Sing	20	amod	_	_
+20	förening	förening	NOUN	_	Case=Nom|Definite=Ind|Gender=Com|Number=Sing	17	obj	_	_
+21	af	af	ADP	_	_	23	case	_	_
+22	instinktlik	instinktlik	ADJ	_	Case=Nom|Definite=Ind|Degree=Pos|Gender=Com|Number=Sing	23	amod	_	_
+23	ingifvelse	ingifvelse	NOUN	_	Case=Nom|Definite=Ind|Gender=Com|Number=Sing	20	nmod	_	_
+24	och	och	CCONJ	_	_	26	cc	_	_
+25	klar	klar	ADJ	_	Case=Nom|Definite=Ind|Degree=Pos|Gender=Com|Number=Sing	26	amod	_	_
+26	besinning	besinning	NOUN	_	Case=Nom|Definite=Ind|Gender=Com|Number=Sing	23	conj	_	_
+27	,	,	PUNCT	_	_	31	punct	_	_
+28	af	af	ADP	_	_	31	case	_	_
+29	bildningsgåfvans	bildningsgåfva	NOUN	_	Case=Gen|Definite=Def|Gender=Com|Number=Sing	31	nmod:poss	_	_
+30	skapande	skapande	ADJ	_	Case=Nom|Degree=Pos|Tense=Pres|VerbForm=Part	31	amod	_	_
+31	kraft	kraft	NOUN	_	Case=Nom|Definite=Ind|Gender=Com|Number=Sing	23	conj	_	_
+32	och	och	CCONJ	_	_	37	cc	_	_
+33	det	den	DET	_	Definite=Def|Gender=Neut|Number=Sing|PronType=Art	36	det	_	_
+34	lugnt	lugn	ADV	_	Degree=Pos	35	advmod	_	_
+35	granskande	granskande	ADJ	_	Case=Nom|Degree=Pos|Tense=Pres|VerbForm=Part	36	amod	_	_
+36	förnuftets	förnufte	NOUN	_	Case=Gen|Definite=Def|Gender=Neut|Number=Sing	37	nmod:poss	_	_
+37	verksamhet	verksamhet	NOUN	_	Case=Nom|Definite=Ind|Gender=Com|Number=Sing	31	conj	_	_
+38	.	.	PUNCT	_	_	6	punct	_	_
+
 # sent_id = 92
 # text = Att dessa filosofiska forskningar icke heller varit utan ett vigtigt inflytande på Konstens utöfning, skall erkännas af hvarje sakkunnig och fördomsfri granskare af denna tids förnämsta konstalster.
 1	Att	att	SCONJ	_	_	11	mark	_	_
@@ -923,8 +1036,3 @@
 79	uttalades	uttala	VERB	_	Mood=Ind|Tense=Past|VerbForm=Fin|Voice=Pass	65	acl:relcl	_	_
 80	.	.	PUNCT	_	_	30	punct	_	_
 
-# sent_id = 108_1_108_2_108_3
-# text = * * *
-1	*	*	PUNCT	_	_	0	punct	_	_
-2	*	*	PUNCT	_	_	1	punct	_	_
-3	*	*	PUNCT	_	_	2	punct	_	_

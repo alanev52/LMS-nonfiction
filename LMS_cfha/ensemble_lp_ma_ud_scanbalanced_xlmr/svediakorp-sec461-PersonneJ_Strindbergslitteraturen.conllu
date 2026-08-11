@@ -1,27 +1,3 @@
-# sent_id = 4
-# text = Det är icke min mening att öka antalet af de vanliga recensionerna öfver dessa arbeten, för eller emot dem.
-1	Det	den	PRON	_	Definite=Def|Gender=Neut|Number=Sing|PronType=Prs	5	expl	_	_
-2	är	vara	AUX	_	Mood=Ind|Tense=Pres|VerbForm=Fin|Voice=Act	5	cop	_	_
-3	icke	icke	PART	_	Polarity=Neg	5	advmod	_	_
-4	min	jag	PRON	_	Case=Gen|Definite=Def|Gender=Com|Number=Sing|Poss=Yes|PronType=Prs	5	nmod:poss	_	_
-5	mening	mening	NOUN	_	Case=Nom|Definite=Ind|Gender=Com|Number=Sing	0	root	_	_
-6	att	att	PART	_	_	7	mark	_	_
-7	öka	öka	VERB	_	VerbForm=Inf|Voice=Act	5	csubj	_	_
-8	antalet	antal	NOUN	_	Case=Nom|Definite=Def|Gender=Neut|Number=Sing	7	obj	_	_
-9	af	af	ADP	_	_	12	case	_	_
-10	de	de	DET	_	Definite=Def|Number=Plur|PronType=Art	12	det	_	_
-11	vanliga	vanlig	ADJ	_	Case=Nom|Definite=Def|Degree=Pos	12	amod	_	_
-12	recensionerna	recension	NOUN	_	Case=Nom|Definite=Def|Gender=Com|Number=Plur	8	nmod	_	_
-13	öfver	öfver	ADP	_	_	15	case	_	_
-14	dessa	denna	DET	_	Definite=Def|Number=Plur|PronType=Dem	15	det	_	_
-15	arbeten	arbete	NOUN	_	Case=Nom|Definite=Ind|Gender=Neut|Number=Plur	12	nmod	_	_
-16	,	,	PUNCT	_	_	17	punct	_	_
-17	för	för	ADP	_	_	15	case	_	_
-18	eller	eller	CCONJ	_	_	20	cc	_	_
-19	emot	emot	ADP	_	_	20	case	_	_
-20	dem	de	PRON	_	Case=Acc|Definite=Def|Number=Plur|PronType=Prs	17	conj	_	_
-21	.	.	PUNCT	_	_	5	punct	_	_
-
 # sent_id = 55
 # text = Men min fullkomliga öfvertygelse är, att det myckna talet om öfveransträngning i skolan oftast är ett kringgående af en verklighet, som rätteligen har ett helt annat namn, och som är ett samhällsondt i högsta grad, emedan den är grunden till en moralisk och kroppslig maskstungenhet hos ungdomen och sedermera blir grunden till maskstungna äktenskap och maskstungna familjeförhållanden.
 1	Men	men	CCONJ	_	_	4	cc	_	_
